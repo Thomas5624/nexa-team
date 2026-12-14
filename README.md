@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&height=230&color=0:0f172a,50:4f46e5,100:06b6d4&text=Nexa%20Team&fontColor=ffffff&fontSize=68&fontAlignY=38&desc=Tu%20decidi.%20Loro%20lavorano.&descSize=22&descAlignY=60&animation=fadeIn" alt="Nexa Team" width="100%"/>
+  <img src="assets/banner.jpg" alt="Nexa Team: tu decidi, loro lavorano" width="100%"/>
 </p>
 
 <p align="center">
@@ -8,7 +8,7 @@
 </p>
 
 <p align="center">
-  <a href="https://nexateam.nexatide.eu"><img src="https://img.shields.io/badge/Scopri_Nexa_Team-nexateam.nexatide.eu-4f46e5?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Sito"/></a>
+  <a href="https://nexateam.nexatide.eu"><img src="https://img.shields.io/badge/Scopri_Nexa_Team-nexateam.nexatide.eu-0F0F0F?style=for-the-badge" alt="Sito"/></a>
   <img src="https://img.shields.io/badge/Stato-In_produzione-22c55e?style=for-the-badge" alt="In produzione"/>
   <img src="https://img.shields.io/badge/Made_in-Italy-009246?style=for-the-badge" alt="Made in Italy"/>
 </p>
@@ -25,6 +25,8 @@ Ogni mattina alle 9:00 il team parte, lavora sui tuoi file in locale e a fine gi
 
 > **Nessun agente pubblica o invia qualcosa senza la tua approvazione.**
 
+<img src="assets/messaggi.jpg" alt="Messaggi di Nexa Team con l'ufficio degli agenti" width="100%"/>
+
 ## 👥 Il team
 
 | Agente | Quando lavora | Cosa fa |
@@ -39,6 +41,8 @@ Ogni mattina alle 9:00 il team parte, lavora sui tuoi file in locale e a fine gi
 Gli agenti si passano il lavoro: per esempio **Ricerca** trova le idee e le gira a **Contenuti**.
 
 ## ⚙️ Come funziona
+
+<img src="assets/task.jpg" alt="Kanban dei task di Nexa Team" width="100%"/>
 
 ```text
  1. Incarico   →  dall'app o da Telegram, con file allegati o in automatico nei giorni scelti
@@ -55,6 +59,8 @@ Gli agenti si passano il lavoro: per esempio **Ricerca** trova le idee e le gira
 - **Modello AI a scelta:** Claude, ChatGPT, Gemini, la tua API key o un modello locale con Ollama
 
 ## 🔒 Privacy prima di tutto
+
+<img src="assets/approvazioni.jpg" alt="Approvazioni da desktop e telefono" width="100%"/>
 
 - 📁 File e lavoro restano **sul tuo computer**, non sui server di Nexatide
 - 🗄️ Dati nel **tuo database**, separato da quello degli altri clienti
@@ -88,7 +94,7 @@ Gli agenti girano su **macOS e Linux** (Windows tramite WSL2); gli incarichi si 
 
 <p align="center">
   <b>Il tuo team ti aspetta.</b><br/><br/>
-  <a href="https://nexateam.nexatide.eu"><img src="https://img.shields.io/badge/Crea_il_tuo_team-nexateam.nexatide.eu-4f46e5?style=for-the-badge" alt="Crea il tuo team"/></a>
+  <a href="https://nexateam.nexatide.eu"><img src="https://img.shields.io/badge/Crea_il_tuo_team-nexateam.nexatide.eu-0F0F0F?style=for-the-badge" alt="Crea il tuo team"/></a>
 </p>
 
 <p align="center"><sub>Progettato e sviluppato da <a href="https://github.com/Thomas5624">Thomas Terrana</a> · <a href="https://nexatide.eu">Nexatide</a></sub></p>
